@@ -1,2 +1,2 @@
 # delivery_website
-A Django-based food delivery website that enables customers to browse restaurants and menus, place and manage orders, and track deliveries. Includes customer, restaurant, and delivery partner portals with authentication, order status updates, ratings, reviews, and admin control.
+This project is a Django-based food delivery system designed to manage online food ordering and delivery operations. It provides separate interfaces for customers, restaurants, and delivery personnel, along with an admin panel for full system control.
